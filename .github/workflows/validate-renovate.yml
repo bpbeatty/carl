@@ -21,4 +21,4 @@ jobs:
   validate:
     permissions:
       contents: read
-    uses: projectbluefin/actions/.github/workflows/reusable-validate-renovate.yml@6f33e16bf3ba4e35d152b869777b5cea96951e2c # v1
+    uses: projectbluefin/actions/.github/workflows/reusable-validate-renovate.yml@bcaaf1ea4c273d29961304473c544df9017dbb5a # v1
